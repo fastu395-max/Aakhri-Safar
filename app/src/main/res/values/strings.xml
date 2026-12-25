@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Aakhri Safar</string>
+    <string name="game_title">AAKHRI SAFAR</string>
+    <string name="game_subtitle">THE 2:17 AM</string>
+    <string name="btn_play">SAFAR SHURU KARO</string>
+    <string name="btn_continue">AAGE BADHO</string>
+    <string name="btn_chapters">CHAPTERS</string>
+    <string name="btn_play_again">PLAY AGAIN</string>
+    <string name="btn_resume">RESUME</string>
+    <string name="btn_restart">CHECKPOINT RESTART</string>
+    <string name="btn_main_menu">MAIN MENU</string>
+    <string name="btn_run">DAUDO</string>
+    <string name="btn_phone">PHONE</string>
+    <string name="btn_interact">ACTION</string>
+    <string name="ending_title">THE END</string>
+    <string name="ending_tagline">Some journeys never end.</string>
+    <string name="pause_title">PAUSED</string>
+    <string name="sound_on">Sound ON</string>
+    <string name="sound_off">Sound OFF</string>
+    <string name="cd_pause">Pause Game</string>
+    <string name="cd_phone">Open Smartphone</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_title_bg">Mist-covered Indian railway platform at 2:17 AM</string>
+    <string name="cd_youtube_thumb">Dark deserted Indian railway platform documentary thumbnail</string>
+    <string name="cd_newspaper">Vintage yellowed railway mystery newspaper clipping</string>
+    <string name="cd_ending_bg">Empty steel railway tracks vanishing into midnight fog</string>
+</resources>

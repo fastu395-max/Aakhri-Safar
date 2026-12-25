@@ -1,0 +1,6 @@
+{
+  "name": "Aakhri Safar",
+  "description": "A cinematic 3D first-person Indian railway psychological horror adventure game following Sooraj from New Delhi to Patna at 2:17 AM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
